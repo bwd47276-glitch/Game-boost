@@ -21,4 +21,4 @@ MIT
 ## Android app (untested)
 Pushing to the `main` branch builds a debug APK with GitHub Actions and posts it under Releases.
 In the app: Import config (`phone.conf`), Choose game, then BOOST.
-Each build has a new debug signature, so uninstall the old version before updating.
+Each build has a new debug signature, so uninstall the old version before updating. 
